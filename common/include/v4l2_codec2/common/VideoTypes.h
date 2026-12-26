@@ -37,6 +37,7 @@ enum class HalPixelFormat : int32_t {
     YCBCR_420_888 = static_cast<int32_t>(HPixelFormat::YCBCR_420_888),
     YV12 = static_cast<int32_t>(HPixelFormat::YV12),
     YCBCR_P010 = static_cast<int32_t>(HPixelFormat::YCBCR_P010),
+    BGRA_8888 = static_cast<int32_t>(HPixelFormat::BGRA_8888),
     // NV12 is not defined at PixelFormat, follow the convention to use fourcc value.
     NV12 = 0x3231564e,
 };
